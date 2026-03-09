@@ -1,0 +1,33 @@
+.galeria{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin:30px;
+}
+
+.foto{
+width:260px;
+height:340px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:aparecer 2s ease;
+transition:0.5s;
+}
+
+.foto:hover{
+transform:scale(1.08) rotate(1deg);
+box-shadow:0 20px 35px rgba(0,0,0,0.3);
+}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
